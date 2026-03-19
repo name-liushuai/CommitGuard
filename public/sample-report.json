@@ -1,0 +1,2873 @@
+{
+  "meta": {
+    "generatedAt": "2026-03-19T03:58:04.119Z",
+    "repoPath": "D:\\new_kunlun\\skyline-kunlun-ui-main",
+    "analyzedCommits": 1000,
+    "dateRange": {
+      "from": "2026-02-04",
+      "to": "2026-03-19"
+    }
+  },
+  "convention": {
+    "commitCompliance": {
+      "total": 1000,
+      "compliant": 782,
+      "rate": 0.782,
+      "violations": [
+        {
+          "hash": "5e614b4",
+          "author": "laijunren",
+          "date": "2026-03-18T18:40:40+08:00",
+          "message": "feat:设备页面 列表字段 去除",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "cbc86ca",
+          "author": "laijunren",
+          "date": "2026-03-18T18:37:42+08:00",
+          "message": "feat:卡线通道下拉接口修改",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7623a89",
+          "author": "李飞",
+          "date": "2026-03-18T14:08:46+08:00",
+          "message": "✨ feat(权限管理): 更新权限相关接口，新增获取用户可见中心列表功能；优化流程审批相关数据处理逻辑 ✨ feat(布局组件): 新增热点组件，优化工作区侧边栏布局 ✨ feat(数据追踪): 扩展埋点用户信息结构，支持更多用户属性",
+          "reasons": [
+            "主题超过 72 字符"
+          ]
+        },
+        {
+          "hash": "a611084",
+          "author": "laijunren",
+          "date": "2026-03-17T17:52:25+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8bde5a7",
+          "author": "0904",
+          "date": "2026-03-17T17:49:53+08:00",
+          "message": "feat:打包优化",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3225240",
+          "author": "liujun",
+          "date": "2026-03-17T17:38:05+08:00",
+          "message": "优化报告弹窗宽度",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "43d30b9",
+          "author": "laijunren",
+          "date": "2026-03-17T16:30:31+08:00",
+          "message": "宽度修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3ca9e73",
+          "author": "liujun",
+          "date": "2026-03-17T14:36:53+08:00",
+          "message": "修改智能体汇总字段",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6a06ad8",
+          "author": "laijunren",
+          "date": "2026-03-17T13:50:09+08:00",
+          "message": "imfs问题优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "bc43108",
+          "author": "laijunren",
+          "date": "2026-03-17T11:00:47+08:00",
+          "message": "位置修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "08c033b",
+          "author": "liushuai",
+          "date": "2026-03-17T09:45:20+08:00",
+          "message": "index on feature/v4.567.0: 521b2057ab ✨ feat(设备信息查询): 增加在线端口数查询",
+          "reasons": [
+            "缺少类型前缀"
+          ]
+        },
+        {
+          "hash": "d175894",
+          "author": "liushuai",
+          "date": "2026-03-17T09:45:20+08:00",
+          "message": "untracked files on feature/v4.567.0: 521b2057ab ✨ feat(设备信息查询): 增加在线端口数查询",
+          "reasons": [
+            "缺少类型前缀"
+          ]
+        },
+        {
+          "hash": "fb7d11d",
+          "author": "laijunren",
+          "date": "2026-03-16T20:41:04+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "ef3e139",
+          "author": "laijunren",
+          "date": "2026-03-16T18:51:43+08:00",
+          "message": "参数修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6d9b1c5",
+          "author": "laijunren",
+          "date": "2026-03-16T18:49:01+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8225374",
+          "author": "liujun",
+          "date": "2026-03-16T18:10:29+08:00",
+          "message": "补充api修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "634b15a",
+          "author": "liujun",
+          "date": "2026-03-16T18:10:15+08:00",
+          "message": "修改智能体查询列表接口",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "10f2913",
+          "author": "liujun",
+          "date": "2026-03-16T17:38:30+08:00",
+          "message": "优化国家回显",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7ead07d",
+          "author": "0904",
+          "date": "2026-03-16T17:32:13+08:00",
+          "message": "feat:搜索优化",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "b1c4b6e",
+          "author": "laijunren",
+          "date": "2026-03-16T17:23:42+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3dc87d7",
+          "author": "laijunren",
+          "date": "2026-03-16T17:19:58+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "0c4e198",
+          "author": "liujun",
+          "date": "2026-03-16T16:49:17+08:00",
+          "message": "优化最终意图表格样式",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "119f4ee",
+          "author": "laijunren",
+          "date": "2026-03-16T16:42:24+08:00",
+          "message": "feat:按钮显示",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "bab3d83",
+          "author": "liujun",
+          "date": "2026-03-16T16:21:02+08:00",
+          "message": "卖家管理字段优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2c0f474",
+          "author": "laijunren",
+          "date": "2026-03-16T16:11:22+08:00",
+          "message": "feat:菜单导入导出权限",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3f827f9",
+          "author": "0904",
+          "date": "2026-03-16T15:46:49+08:00",
+          "message": "feat:1",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "42b9b1c",
+          "author": "0904",
+          "date": "2026-03-16T15:38:14+08:00",
+          "message": "feat： 1",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "de153c0",
+          "author": "laijunren",
+          "date": "2026-03-16T10:35:58+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d54544e",
+          "author": "温嘉敦",
+          "date": "2026-03-16T10:27:33+08:00",
+          "message": "fix: 暂存",
+          "reasons": [
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "d5e0847",
+          "author": "laijunren",
+          "date": "2026-03-13T18:24:52+08:00",
+          "message": "卡线路由接口替换",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7da9279",
+          "author": "laijunren",
+          "date": "2026-03-13T18:10:37+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "c6732c7",
+          "author": "laijunren",
+          "date": "2026-03-13T16:28:38+08:00",
+          "message": "打印",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "f441728",
+          "author": "李飞",
+          "date": "2026-03-13T15:34:20+08:00",
+          "message": "✨ feat(信息查询 - 对接/落地网关 - 落地网关):新增vod、dongle动态获取ucs服务ip兼容",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "9089a28",
+          "author": "liujun",
+          "date": "2026-03-13T15:01:19+08:00",
+          "message": "修改应还款金额校验规则",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d627c47",
+          "author": "laijunren",
+          "date": "2026-03-13T14:07:46+08:00",
+          "message": "路由通道",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "5c9af8c",
+          "author": "laijunren",
+          "date": "2026-03-13T11:39:55+08:00",
+          "message": "端口通道",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "fee0d56",
+          "author": "laijunren",
+          "date": "2026-03-13T11:35:44+08:00",
+          "message": "端口设备",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "54ae901",
+          "author": "李飞",
+          "date": "2026-03-13T11:03:25+08:00",
+          "message": "✨ feat(运营中心 - 公共 - 终端设备管理):vod服务器管理新增所在UCS服务器IP字段配置",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "4f3750f",
+          "author": "0904",
+          "date": "2026-03-13T09:26:46+08:00",
+          "message": "feat: 1",
+          "reasons": [
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "628feaf",
+          "author": "0904",
+          "date": "2026-03-13T09:22:47+08:00",
+          "message": "feat:11",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "f59739d",
+          "author": "0904",
+          "date": "2026-03-13T09:20:21+08:00",
+          "message": "feat:1",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "4081c0a",
+          "author": "0904",
+          "date": "2026-03-13T09:18:54+08:00",
+          "message": "1",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "e55fefd",
+          "author": "0904",
+          "date": "2026-03-13T09:17:44+08:00",
+          "message": "feat:2",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "3eb4120",
+          "author": "0904",
+          "date": "2026-03-13T09:16:37+08:00",
+          "message": "feat：1",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "453fe08",
+          "author": "0904",
+          "date": "2026-03-13T09:15:12+08:00",
+          "message": "feat1",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "81aef01",
+          "author": "0904",
+          "date": "2026-03-13T09:14:55+08:00",
+          "message": "feat：1",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "329e522",
+          "author": "liujun",
+          "date": "2026-03-12T20:21:59+08:00",
+          "message": "优化字段传参",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8b4e9ae",
+          "author": "laijunren",
+          "date": "2026-03-12T19:05:47+08:00",
+          "message": "规约",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "d03079b",
+          "author": "tanqiwen",
+          "date": "2026-03-12T18:10:11+08:00",
+          "message": "bug",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d55e78b",
+          "author": "laijunren",
+          "date": "2026-03-12T17:22:34+08:00",
+          "message": "编辑",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "c99d73a",
+          "author": "laijunren",
+          "date": "2026-03-12T16:43:25+08:00",
+          "message": "应用敏感词 迁移问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8b5cf0e",
+          "author": "laijunren",
+          "date": "2026-03-12T16:39:54+08:00",
+          "message": "端口通道",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f771c87",
+          "author": "0904",
+          "date": "2026-03-12T11:39:10+08:00",
+          "message": "feat:1",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "ae6c312",
+          "author": "0904",
+          "date": "2026-03-12T11:27:03+08:00",
+          "message": "feat: 1",
+          "reasons": [
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "b520c3e",
+          "author": "0904",
+          "date": "2026-03-12T11:19:10+08:00",
+          "message": "feat:11",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "bc1c358",
+          "author": "laijunren",
+          "date": "2026-03-12T10:23:18+08:00",
+          "message": "feat: introduce equipment management page with search functionality and add seat data configuration.",
+          "reasons": [
+            "主题超过 72 字符"
+          ]
+        },
+        {
+          "hash": "c848073",
+          "author": "liushuai",
+          "date": "2026-03-12T10:05:01+08:00",
+          "message": "✨ feat(号码供应商): 联调",
+          "reasons": [
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "d782756",
+          "author": "liujun",
+          "date": "2026-03-11T18:50:34+08:00",
+          "message": "新增紧急联系人相关功能",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6f13505",
+          "author": "laijunren",
+          "date": "2026-03-11T18:40:24+08:00",
+          "message": "菜单问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f8c4e6f",
+          "author": "李飞",
+          "date": "2026-03-11T15:59:13+08:00",
+          "message": "✨ feat(采购管理 - 设备租赁管理 - 租赁单):启用财务审批流程接口调用并移除调试日志",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "88d6fe9",
+          "author": "laijunren",
+          "date": "2026-03-11T14:52:49+08:00",
+          "message": "feat: Add rule engine management UI components for rule configuration, editing, and building.",
+          "reasons": [
+            "主题超过 72 字符"
+          ]
+        },
+        {
+          "hash": "5ce5127",
+          "author": "laijunren",
+          "date": "2026-03-10T18:28:12+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "e10a813",
+          "author": "laijunren",
+          "date": "2026-03-10T18:22:52+08:00",
+          "message": "执行命令接口",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "13c2bf3",
+          "author": "laijunren",
+          "date": "2026-03-10T17:15:53+08:00",
+          "message": "外发路由修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "bc97035",
+          "author": "laijunren",
+          "date": "2026-03-10T17:06:53+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6ddf6b7",
+          "author": "laijunren",
+          "date": "2026-03-10T15:58:16+08:00",
+          "message": "代理商问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "48d5fb1",
+          "author": "liujun",
+          "date": "2026-03-10T15:45:25+08:00",
+          "message": "补充挂机短信修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "e890ee5",
+          "author": "liujun",
+          "date": "2026-03-10T15:41:44+08:00",
+          "message": "增加 金融催收-紧急联系人转达",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3b6daec",
+          "author": "laijunren",
+          "date": "2026-03-10T15:12:37+08:00",
+          "message": "样式优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "87ea253",
+          "author": "laijunren",
+          "date": "2026-03-10T13:46:18+08:00",
+          "message": "菜单搜索",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "645491a",
+          "author": "laijunren",
+          "date": "2026-03-10T11:26:21+08:00",
+          "message": "样式",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "b5115fe",
+          "author": "laijunren",
+          "date": "2026-03-10T09:23:01+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "06d0701",
+          "author": "laijunren",
+          "date": "2026-03-09T21:04:02+08:00",
+          "message": "菜单搜索",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "21e25e1",
+          "author": "laijunren",
+          "date": "2026-03-09T20:42:57+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6b87b48",
+          "author": "laijunren",
+          "date": "2026-03-09T20:07:27+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "c90c500",
+          "author": "laijunren",
+          "date": "2026-03-09T18:59:32+08:00",
+          "message": "执行命令",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "33a0822",
+          "author": "liujun",
+          "date": "2026-03-09T18:43:50+08:00",
+          "message": "展会版字段特殊处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "504c008",
+          "author": "laijunren",
+          "date": "2026-03-09T18:39:21+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "067d2bf",
+          "author": "laijunren",
+          "date": "2026-03-09T17:24:37+08:00",
+          "message": "页面优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "b62243e",
+          "author": "laijunren",
+          "date": "2026-03-09T16:03:15+08:00",
+          "message": "迭代",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "974c591",
+          "author": "laijunren",
+          "date": "2026-03-09T13:57:17+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "63183ca",
+          "author": "laijunren",
+          "date": "2026-03-09T11:55:50+08:00",
+          "message": "imfs-new  新增菜单搜索",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f025f14",
+          "author": "0904",
+          "date": "2026-03-09T11:34:14+08:00",
+          "message": "feat: 最新",
+          "reasons": [
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "2a18a92",
+          "author": "laijunren",
+          "date": "2026-03-06T17:52:36+08:00",
+          "message": "公共管理 终端设备管理 补全菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2efdd16",
+          "author": "laijunren",
+          "date": "2026-03-06T15:07:40+08:00",
+          "message": "供应商数据过大问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "28bfb03",
+          "author": "0904",
+          "date": "2026-03-06T14:03:18+08:00",
+          "message": "feat:vite升级",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "4a7b21c",
+          "author": "0904",
+          "date": "2026-03-06T13:12:38+08:00",
+          "message": "feat:1",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短",
+            "主题无意义"
+          ]
+        },
+        {
+          "hash": "0d95b85",
+          "author": "0904",
+          "date": "2026-03-06T12:57:03+08:00",
+          "message": "feat：vite升级",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "50e119d",
+          "author": "liujun",
+          "date": "2026-03-06T12:01:22+08:00",
+          "message": "优化行业切换",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "94d6d5d",
+          "author": "0904",
+          "date": "2026-03-06T11:16:25+08:00",
+          "message": "feat：依赖安装地址修改",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "05898fd",
+          "author": "hecan",
+          "date": "2026-03-05T18:54:53+08:00",
+          "message": "fix:优化了 API 参数结构，但引入两个需修复的问题：",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "136632c",
+          "author": "laijunren",
+          "date": "2026-03-05T18:07:55+08:00",
+          "message": "样式调整",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "e9735fa",
+          "author": "laijunren",
+          "date": "2026-03-05T18:04:01+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "9603170",
+          "author": "hecan",
+          "date": "2026-03-05T17:54:15+08:00",
+          "message": "fix:重置问题",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "0958bdd",
+          "author": "hecan",
+          "date": "2026-03-05T15:50:56+08:00",
+          "message": "fix:PWA 日账单报表页面 3 个问题已全部修复：",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "37dbb85",
+          "author": "laijunren",
+          "date": "2026-03-05T14:47:21+08:00",
+          "message": "日志优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6ce3479",
+          "author": "laijunren",
+          "date": "2026-03-05T13:55:59+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3f401ad",
+          "author": "liujun",
+          "date": "2026-03-05T11:04:44+08:00",
+          "message": "优化行业变化处理逻辑",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6c76d9f",
+          "author": "liujun",
+          "date": "2026-03-05T10:57:52+08:00",
+          "message": "切换行业控制货币单位显隐",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2d875e6",
+          "author": "liujun",
+          "date": "2026-03-05T09:52:50+08:00",
+          "message": "imfs 语音统计拆分智能体统计",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a18601a",
+          "author": "laijunren",
+          "date": "2026-03-05T09:49:38+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "37235fe",
+          "author": "laijunren",
+          "date": "2026-03-05T09:42:28+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "102b802",
+          "author": "laijunren",
+          "date": "2026-03-05T09:23:57+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "b769c5b",
+          "author": "laijunren",
+          "date": "2026-03-04T20:25:26+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "85eb65b",
+          "author": "laijunren",
+          "date": "2026-03-04T20:24:37+08:00",
+          "message": "样式调整",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7f5d337",
+          "author": "laijunren",
+          "date": "2026-03-04T19:24:40+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "1c041c3",
+          "author": "laijunren",
+          "date": "2026-03-04T19:18:30+08:00",
+          "message": "日志 优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "dcee96d",
+          "author": "laijunren",
+          "date": "2026-03-04T17:56:15+08:00",
+          "message": "imfs 菜单样式 调整",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "22d94d8",
+          "author": "laijunren",
+          "date": "2026-03-04T17:33:41+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "9007100",
+          "author": "laijunren",
+          "date": "2026-03-04T15:50:56+08:00",
+          "message": "路由修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "cc6dc41",
+          "author": "laijunren",
+          "date": "2026-03-04T15:16:40+08:00",
+          "message": "菜单调整",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a5b2419",
+          "author": "liujun",
+          "date": "2026-03-04T14:19:46+08:00",
+          "message": "记录拆分智能体，卖价智能体优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "0518081",
+          "author": "laijunren",
+          "date": "2026-03-04T09:12:51+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "0fd31ca",
+          "author": "laijunren",
+          "date": "2026-03-04T09:12:05+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "731fcf1",
+          "author": "laijunren",
+          "date": "2026-03-03T17:54:08+08:00",
+          "message": "判断",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "7763fde",
+          "author": "laijunren",
+          "date": "2026-03-03T17:49:28+08:00",
+          "message": "菜单修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "454c3de",
+          "author": "zhl",
+          "date": "2026-03-03T17:11:24+08:00",
+          "message": "数据统计-产品端口统计信息",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f2115d4",
+          "author": "laijunren",
+          "date": "2026-03-03T16:18:50+08:00",
+          "message": "错误码",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d405f5a",
+          "author": "laijunren",
+          "date": "2026-03-03T15:53:17+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "9ae380b",
+          "author": "laijunren",
+          "date": "2026-03-02T20:58:23+08:00",
+          "message": "流水线",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "edd2df4",
+          "author": "laijunren",
+          "date": "2026-03-02T18:33:37+08:00",
+          "message": "Merge branch 'feature/v4.547.0' into feature/v0.999.999",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "e892598",
+          "author": "laijunren",
+          "date": "2026-03-02T17:48:08+08:00",
+          "message": "提示优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "5d450c5",
+          "author": "laijunren",
+          "date": "2026-03-02T17:28:35+08:00",
+          "message": "加个判断",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "eb6d8de",
+          "author": "liujun",
+          "date": "2026-03-02T17:19:12+08:00",
+          "message": "新增剔除号码按钮权限控制",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "359c730",
+          "author": "laijunren",
+          "date": "2026-03-02T17:13:37+08:00",
+          "message": "菜单调整",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f616115",
+          "author": "laijunren",
+          "date": "2026-03-02T13:59:44+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f02dae6",
+          "author": "laijunren",
+          "date": "2026-02-28T18:25:28+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "78acbd4",
+          "author": "laijunren",
+          "date": "2026-02-28T17:45:31+08:00",
+          "message": "日志优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "4dbe898",
+          "author": "laijunren",
+          "date": "2026-02-28T17:31:31+08:00",
+          "message": "imfs 自定义 菜单样式",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6b419ad",
+          "author": "laijunren",
+          "date": "2026-02-28T16:46:30+08:00",
+          "message": "样式优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8b0d246",
+          "author": "liujun",
+          "date": "2026-02-28T16:43:46+08:00",
+          "message": "去除切换基础信息调用接口逻辑",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2b272f5",
+          "author": "liujun",
+          "date": "2026-02-28T16:41:16+08:00",
+          "message": "去除切换基础信息调用接口逻辑",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "61af7b1",
+          "author": "laijunren",
+          "date": "2026-02-28T16:30:35+08:00",
+          "message": "日志优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "9e9dda3",
+          "author": "laijunren",
+          "date": "2026-02-28T16:29:01+08:00",
+          "message": "日志优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "dd61906",
+          "author": "laijunren",
+          "date": "2026-02-28T15:11:36+08:00",
+          "message": "样式优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3ba7f35",
+          "author": "laijunren",
+          "date": "2026-02-28T14:23:51+08:00",
+          "message": "验证问题",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "30d3687",
+          "author": "laijunren",
+          "date": "2026-02-28T13:51:58+08:00",
+          "message": "日志优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2bd676d",
+          "author": "laijunren",
+          "date": "2026-02-28T11:58:43+08:00",
+          "message": "问题修复",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "396cb1f",
+          "author": "liujun",
+          "date": "2026-02-28T10:08:37+08:00",
+          "message": "优化剔除号码按钮显示逻辑",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a9e9fae",
+          "author": "liujun",
+          "date": "2026-02-27T18:37:53+08:00",
+          "message": "自动重呼增加剔除号码功能",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "364d9f6",
+          "author": "laijunren",
+          "date": "2026-02-27T18:24:26+08:00",
+          "message": "接口更换",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a83812a",
+          "author": "laijunren",
+          "date": "2026-02-27T18:09:19+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "53be1ac",
+          "author": "laijunren",
+          "date": "2026-02-27T16:50:27+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "aea681e",
+          "author": "laijunren",
+          "date": "2026-02-27T16:22:20+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d2240f9",
+          "author": "laijunren",
+          "date": "2026-02-27T16:21:45+08:00",
+          "message": "按钮位置",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "4910ea9",
+          "author": "laijunren",
+          "date": "2026-02-27T16:08:12+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "1370ede",
+          "author": "laijunren",
+          "date": "2026-02-27T15:40:57+08:00",
+          "message": "捡入直连资源管理 检查接口",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "1676371",
+          "author": "laijunren",
+          "date": "2026-02-27T15:15:44+08:00",
+          "message": "日志优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "4eb309f",
+          "author": "laijunren",
+          "date": "2026-02-27T11:20:07+08:00",
+          "message": "sid 日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "5259a6c",
+          "author": "liujun",
+          "date": "2026-02-26T18:23:41+08:00",
+          "message": "修改短信内容变量显示",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "19e989c",
+          "author": "laijunren",
+          "date": "2026-02-26T18:05:29+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f08013d",
+          "author": "laijunren",
+          "date": "2026-02-26T18:04:57+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "45c3e32",
+          "author": "laijunren",
+          "date": "2026-02-26T16:27:56+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "090b43a",
+          "author": "laijunren",
+          "date": "2026-02-26T15:25:26+08:00",
+          "message": "规则引擎日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "eddc247",
+          "author": "laijunren",
+          "date": "2026-02-26T13:48:15+08:00",
+          "message": "隐藏路由",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f0201fe",
+          "author": "laijunren",
+          "date": "2026-02-25T16:52:11+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "0c17cf7",
+          "author": "laijunren",
+          "date": "2026-02-25T15:28:04+08:00",
+          "message": "接口更换",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8c64e5b",
+          "author": "laijunren",
+          "date": "2026-02-25T14:55:07+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a66d281",
+          "author": "laijunren",
+          "date": "2026-02-25T14:47:37+08:00",
+          "message": "搜索下拉",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "5a62e1f",
+          "author": "laijunren",
+          "date": "2026-02-25T14:42:05+08:00",
+          "message": "log",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2544c64",
+          "author": "laijunren",
+          "date": "2026-02-25T14:25:57+08:00",
+          "message": "去掉",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "f8e6b54",
+          "author": "laijunren",
+          "date": "2026-02-25T14:06:42+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "9260792",
+          "author": "laijunren",
+          "date": "2026-02-25T13:53:25+08:00",
+          "message": "文案修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "aea3059",
+          "author": "laijunren",
+          "date": "2026-02-25T13:53:00+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "36dc3cd",
+          "author": "laijunren",
+          "date": "2026-02-24T17:04:56+08:00",
+          "message": "日志",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "920e21b",
+          "author": "laijunren",
+          "date": "2026-02-24T15:47:57+08:00",
+          "message": "迭代功能 同步",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "326ba3c",
+          "author": "laijunren",
+          "date": "2026-02-24T14:15:57+08:00",
+          "message": "提示优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "c3d26b6",
+          "author": "laijunren",
+          "date": "2026-02-13T16:59:45+08:00",
+          "message": "跳转问题",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "ea6ca03",
+          "author": "laijunren",
+          "date": "2026-02-13T16:32:52+08:00",
+          "message": "接口",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "9259d25",
+          "author": "laijunren",
+          "date": "2026-02-13T16:32:02+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a787590",
+          "author": "penghuantong",
+          "date": "2026-02-13T16:21:15+08:00",
+          "message": "✨ feat(综合设置 - 代理商设置 - 角色管理): 联调",
+          "reasons": [
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "3ac6537",
+          "author": "laijunren",
+          "date": "2026-02-13T16:08:24+08:00",
+          "message": "文案修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "9b06266",
+          "author": "laijunren",
+          "date": "2026-02-13T16:02:14+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a848293",
+          "author": "xiaoruoxuan",
+          "date": "2026-02-13T15:54:14+08:00",
+          "message": "✨ feat: 优化",
+          "reasons": [
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "bfe521e",
+          "author": "laijunren",
+          "date": "2026-02-13T14:19:52+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "05aeeb2",
+          "author": "laijunren",
+          "date": "2026-02-12T18:29:23+08:00",
+          "message": "菜单",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "0fa92f6",
+          "author": "laijunren",
+          "date": "2026-02-12T17:31:58+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d85e15e",
+          "author": "laijunren",
+          "date": "2026-02-12T16:39:42+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f33d3f9",
+          "author": "laijunren",
+          "date": "2026-02-12T14:21:13+08:00",
+          "message": "样式优化",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "86a683e",
+          "author": "laijunren",
+          "date": "2026-02-12T14:00:09+08:00",
+          "message": "短链规则",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "1514d43",
+          "author": "李飞",
+          "date": "2026-02-12T12:36:15+08:00",
+          "message": "(运营中心 - 公共 - 营销活动管理 - 参与活动申请): 申请绑定复选框勾选规则优化",
+          "reasons": [
+            "缺少类型前缀"
+          ]
+        },
+        {
+          "hash": "215e366",
+          "author": "laijunren",
+          "date": "2026-02-12T11:01:51+08:00",
+          "message": "迭代",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "1aa9ebc",
+          "author": "laijunren",
+          "date": "2026-02-12T09:36:49+08:00",
+          "message": "DND单日号码拦截上限 按钮权限",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "5d1d9a0",
+          "author": "laijunren",
+          "date": "2026-02-12T09:33:23+08:00",
+          "message": "直连通道 权限",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "5a3d4b8",
+          "author": "laijunren",
+          "date": "2026-02-12T09:11:25+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "03258fc",
+          "author": "penghuantong",
+          "date": "2026-02-11T17:04:57+08:00",
+          "message": "✨ feat(报表分析 - 星推官报表 - 星推官PWA报表): 联调",
+          "reasons": [
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "b5e865d",
+          "author": "laijunren",
+          "date": "2026-02-11T16:45:10+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "c55a045",
+          "author": "laijunren",
+          "date": "2026-02-11T11:41:26+08:00",
+          "message": "规则引擎问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "29ec2ec",
+          "author": "laijunren",
+          "date": "2026-02-11T09:32:14+08:00",
+          "message": "base",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7360e16",
+          "author": "laijunren",
+          "date": "2026-02-11T09:32:04+08:00",
+          "message": "绑定",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "32b3c34",
+          "author": "李飞",
+          "date": "2026-02-10T18:18:12+08:00",
+          "message": "(综合设置 - 审批流管理 - 审批流配置): 新增流程说明、适用部门查询显示",
+          "reasons": [
+            "缺少类型前缀"
+          ]
+        },
+        {
+          "hash": "27622af",
+          "author": "liujun",
+          "date": "2026-02-09T16:53:37+08:00",
+          "message": "优化推送方式字符显示",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "be0f980",
+          "author": "liujun",
+          "date": "2026-02-09T16:40:35+08:00",
+          "message": "语音回调地址增加推送方式字段",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "1f28cd6",
+          "author": "laijunren",
+          "date": "2026-02-07T16:23:57+08:00",
+          "message": "短链追踪 字段权限配置",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "3350b9e",
+          "author": "laijunren",
+          "date": "2026-02-07T15:13:54+08:00",
+          "message": "短信记录",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7a25f7a",
+          "author": "laijunren",
+          "date": "2026-02-07T09:28:14+08:00",
+          "message": "组件空primaryKey 处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "541387e",
+          "author": "wzl",
+          "date": "2026-02-06T19:23:14+08:00",
+          "message": "feat:新增平台内置域名与abtest",
+          "reasons": [
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f5aa6be",
+          "author": "laijunren",
+          "date": "2026-02-06T15:57:41+08:00",
+          "message": "规则引擎",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8b9d7c5",
+          "author": "laijunren",
+          "date": "2026-02-06T10:25:02+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "8a5468d",
+          "author": "laijunren",
+          "date": "2026-02-06T10:12:30+08:00",
+          "message": "问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "2c6b715",
+          "author": "laijunren",
+          "date": "2026-02-06T09:25:51+08:00",
+          "message": "table",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "b90d1e2",
+          "author": "laijunren",
+          "date": "2026-02-05T21:36:10+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a8a5af5",
+          "author": "laijunren",
+          "date": "2026-02-05T21:10:51+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "f9472d9",
+          "author": "laijunren",
+          "date": "2026-02-05T20:38:31+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "06ffc05",
+          "author": "xiaoruoxuan",
+          "date": "2026-02-05T18:33:07+08:00",
+          "message": "🐞 fix:",
+          "reasons": [
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "38cb48b",
+          "author": "laijunren",
+          "date": "2026-02-05T16:21:04+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "c4c900b",
+          "author": "laijunren",
+          "date": "2026-02-05T14:58:06+08:00",
+          "message": "问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "e50b182",
+          "author": "laijunren",
+          "date": "2026-02-05T11:59:57+08:00",
+          "message": "问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "7b18aeb",
+          "author": "laijunren",
+          "date": "2026-02-05T11:13:37+08:00",
+          "message": "问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "bbeceee",
+          "author": "laijunren",
+          "date": "2026-02-05T10:28:08+08:00",
+          "message": "跳转",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格",
+            "主题过短"
+          ]
+        },
+        {
+          "hash": "54b518a",
+          "author": "laijunren",
+          "date": "2026-02-04T21:39:23+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "a8c8cc3",
+          "author": "laijunren",
+          "date": "2026-02-04T18:03:06+08:00",
+          "message": "opt路由",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "6331092",
+          "author": "liujun",
+          "date": "2026-02-04T17:20:30+08:00",
+          "message": "修复语种下拉接口问题",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "9b3b62c",
+          "author": "laijunren",
+          "date": "2026-02-04T17:00:58+08:00",
+          "message": "外发路由",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "179a0d9",
+          "author": "laijunren",
+          "date": "2026-02-04T16:47:51+08:00",
+          "message": "问题处理",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "d7ea05f",
+          "author": "laijunren",
+          "date": "2026-02-04T16:15:26+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "26499ca",
+          "author": "liujun",
+          "date": "2026-02-04T14:30:48+08:00",
+          "message": "CC通话记录增加导出按钮权限",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        },
+        {
+          "hash": "baba77b",
+          "author": "laijunren",
+          "date": "2026-02-04T14:14:30+08:00",
+          "message": "问题修改",
+          "reasons": [
+            "缺少类型前缀",
+            "缺少冒号后的空格"
+          ]
+        }
+      ]
+    },
+    "typeDistribution": {
+      "feat": 708,
+      "fix": 72,
+      "refactor": 4,
+      "chore": 1,
+      "docs": 1
+    },
+    "weeklyTrend": [
+      {
+        "week": "2026-W06",
+        "total": 164,
+        "compliant": 139,
+        "rate": 0.8475609756097561
+      },
+      {
+        "week": "2026-W07",
+        "total": 112,
+        "compliant": 86,
+        "rate": 0.7678571428571429
+      },
+      {
+        "week": "2026-W09",
+        "total": 146,
+        "compliant": 105,
+        "rate": 0.7191780821917808
+      },
+      {
+        "week": "2026-W10",
+        "total": 185,
+        "compliant": 142,
+        "rate": 0.7675675675675676
+      },
+      {
+        "week": "2026-W11",
+        "total": 242,
+        "compliant": 188,
+        "rate": 0.7768595041322314
+      },
+      {
+        "week": "2026-W12",
+        "total": 151,
+        "compliant": 122,
+        "rate": 0.8079470198675497
+      }
+    ]
+  },
+  "contributors": [
+    {
+      "name": "1097",
+      "email": "chenxi32@dingtalk.com",
+      "commits": 4,
+      "compliantCommits": 4,
+      "linesAdded": 174,
+      "linesDeleted": 7567,
+      "typeBreakdown": {
+        "feat": 4
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 1
+    },
+    {
+      "name": "liushuai",
+      "email": "uii6331@dingtalk.com",
+      "commits": 137,
+      "compliantCommits": 134,
+      "linesAdded": 14618,
+      "linesDeleted": 1842,
+      "typeBreakdown": {
+        "feat": 118
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        14,
+        14,
+        0,
+        9,
+        16,
+        20,
+        19,
+        11,
+        10,
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.9781021897810219
+    },
+    {
+      "name": "温嘉敦",
+      "email": "591883039@qq.com",
+      "commits": 67,
+      "compliantCommits": 66,
+      "linesAdded": 31929,
+      "linesDeleted": 1763,
+      "typeBreakdown": {
+        "feat": 19,
+        "fix": 43,
+        "refactor": 4,
+        "docs": 1
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        9,
+        4,
+        0,
+        5,
+        5,
+        12,
+        5,
+        9,
+        6,
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.9850746268656716
+    },
+    {
+      "name": "penghuantong",
+      "email": "pengxiansheng1128@dingtalk.com",
+      "commits": 170,
+      "compliantCommits": 168,
+      "linesAdded": 13836,
+      "linesDeleted": 4465,
+      "typeBreakdown": {
+        "feat": 168
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        10,
+        14,
+        18,
+        8,
+        10,
+        9,
+        15,
+        17,
+        26,
+        15,
+        8,
+        6,
+        13,
+        0,
+        0
+      ],
+      "complianceRate": 0.9882352941176471
+    },
+    {
+      "name": "tanqiwen",
+      "email": "1nb_4zs0jtqwlm@dingtalk.com",
+      "commits": 85,
+      "compliantCommits": 84,
+      "linesAdded": 7251,
+      "linesDeleted": 1075,
+      "typeBreakdown": {
+        "feat": 59,
+        "fix": 21
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        8,
+        6,
+        5,
+        2,
+        7,
+        4,
+        8,
+        10,
+        11,
+        17,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.9882352941176471
+    },
+    {
+      "name": "xiaoruoxuan",
+      "email": "xiaoruoxuan0035@dingtalk.com",
+      "commits": 157,
+      "compliantCommits": 155,
+      "linesAdded": 26930,
+      "linesDeleted": 8618,
+      "typeBreakdown": {
+        "feat": 156
+      },
+      "hourDistribution": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        11,
+        13,
+        0,
+        8,
+        14,
+        20,
+        16,
+        16,
+        20,
+        11,
+        10,
+        3,
+        1,
+        2
+      ],
+      "complianceRate": 0.9872611464968153
+    },
+    {
+      "name": "李飞",
+      "email": "876451336@qq.com",
+      "commits": 89,
+      "compliantCommits": 83,
+      "linesAdded": 7113,
+      "linesDeleted": 1759,
+      "typeBreakdown": {
+        "feat": 76,
+        "fix": 2
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        7,
+        4,
+        3,
+        13,
+        9,
+        4,
+        15,
+        14,
+        8,
+        2,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.9325842696629213
+    },
+    {
+      "name": "laijunren",
+      "email": "laijunren5252@dingtalk.com",
+      "commits": 172,
+      "compliantCommits": 22,
+      "linesAdded": 25379,
+      "linesDeleted": 38000,
+      "typeBreakdown": {
+        "feat": 28
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        6,
+        11,
+        0,
+        9,
+        17,
+        17,
+        33,
+        26,
+        23,
+        3,
+        7,
+        4,
+        0,
+        0
+      ],
+      "complianceRate": 0.12790697674418605
+    },
+    {
+      "name": "0904",
+      "email": "1228530470@qq.com",
+      "commits": 53,
+      "compliantCommits": 33,
+      "linesAdded": 6239,
+      "linesDeleted": 3628,
+      "typeBreakdown": {
+        "feat": 50,
+        "chore": 1
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        9,
+        2,
+        8,
+        3,
+        5,
+        2,
+        4,
+        5,
+        6,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.6226415094339622
+    },
+    {
+      "name": "liujun",
+      "email": "liujun6283@dingtalk.com",
+      "commits": 28,
+      "compliantCommits": 0,
+      "linesAdded": 2022,
+      "linesDeleted": 184,
+      "typeBreakdown": {},
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        3,
+        3,
+        6,
+        4,
+        6,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0
+    },
+    {
+      "name": "zhl",
+      "email": "zhanghuaili1255@dingtalk.com",
+      "commits": 23,
+      "compliantCommits": 22,
+      "linesAdded": 2768,
+      "linesDeleted": 22435,
+      "typeBreakdown": {
+        "feat": 22
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        0,
+        4,
+        5,
+        2,
+        2,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.9565217391304348
+    },
+    {
+      "name": "hecan",
+      "email": "diluxiao@163.com",
+      "commits": 12,
+      "compliantCommits": 9,
+      "linesAdded": 763,
+      "linesDeleted": 130,
+      "typeBreakdown": {
+        "fix": 6,
+        "feat": 5
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "complianceRate": 0.75
+    },
+    {
+      "name": "hecan-ai",
+      "email": "diluxiao@163.com",
+      "commits": 1,
+      "compliantCommits": 1,
+      "linesAdded": 2,
+      "linesDeleted": 0,
+      "typeBreakdown": {
+        "feat": 1
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 1
+    },
+    {
+      "name": "wzl",
+      "email": "en3_m984dx56h@dingtalk.com",
+      "commits": 2,
+      "compliantCommits": 1,
+      "linesAdded": 9465,
+      "linesDeleted": 156,
+      "typeBreakdown": {
+        "feat": 2
+      },
+      "hourDistribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complianceRate": 0.5
+    }
+  ],
+  "trends": {
+    "weekly": [
+      {
+        "week": "2026-W06",
+        "commits": 164,
+        "linesAdded": 28022,
+        "linesDeleted": 17013,
+        "contributors": 12
+      },
+      {
+        "week": "2026-W07",
+        "commits": 112,
+        "linesAdded": 22942,
+        "linesDeleted": 8255,
+        "contributors": 10
+      },
+      {
+        "week": "2026-W09",
+        "commits": 146,
+        "linesAdded": 18355,
+        "linesDeleted": 28533,
+        "contributors": 8
+      },
+      {
+        "week": "2026-W10",
+        "commits": 185,
+        "linesAdded": 17453,
+        "linesDeleted": 25577,
+        "contributors": 11
+      },
+      {
+        "week": "2026-W11",
+        "commits": 242,
+        "linesAdded": 45946,
+        "linesDeleted": 7950,
+        "contributors": 9
+      },
+      {
+        "week": "2026-W12",
+        "commits": 151,
+        "linesAdded": 15771,
+        "linesDeleted": 4294,
+        "contributors": 9
+      }
+    ],
+    "hotFiles": [
+      {
+        "path": "src/views/imfs/src/bill/sms/send/data.tsx",
+        "changes": 32
+      },
+      {
+        "path": "src/views/imfs/src/bill/sms/send/index.vue",
+        "changes": 32
+      },
+      {
+        "path": "src/config/base.config.ts",
+        "changes": 31
+      },
+      {
+        "path": "src/views/imfs/src/manage/twoway/twowayappport/com/port-binding-dialog.vue",
+        "changes": 24
+      },
+      {
+        "path": "src/views/csc/src/report-analysis/r-exhibition-activity-roi/consumption-detail.vue",
+        "changes": 21
+      },
+      {
+        "path": "src/layouts/layout-component-container.vue",
+        "changes": 20
+      },
+      {
+        "path": "src/views/imfs/src/manage/rule-engine/com/rule-form.vue",
+        "changes": 20
+      },
+      {
+        "path": "package.json",
+        "changes": 20
+      },
+      {
+        "path": "src/views/csc/src/report-analysis/roi-raise/roi-raise-details.vue",
+        "changes": 20
+      },
+      {
+        "path": "src/views/csc/src/report-analysis/roi-raise/components/clue-detail.vue",
+        "changes": 19
+      }
+    ]
+  }
+}
