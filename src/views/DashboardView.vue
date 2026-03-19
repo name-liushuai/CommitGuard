@@ -39,6 +39,9 @@
           <template #default="{ row }"><code class="hash-code">{{ row.hash }}</code></template>
         </el-table-column>
         <el-table-column prop="author" label="作者" width="120" />
+        <el-table-column prop="date" label="提交时间" width="160">
+          <template #default="{ row }">{{ formatDate(row.date) }}</template>
+        </el-table-column>
         <el-table-column prop="message" label="提交消息" min-width="300" show-overflow-tooltip />
         <el-table-column label="违规原因" min-width="200">
           <template #default="{ row }">
@@ -81,6 +84,10 @@ const complianceTrend = computed(() =>
 const recentViolations = computed(() =>
   (report.value?.convention.commitCompliance.violations ?? []).slice(0, 5)
 )
+
+function formatDate(d: string) {
+  return new Date(d).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
+}
 </script>
 
 <style scoped>
